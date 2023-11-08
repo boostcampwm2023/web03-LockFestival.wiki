@@ -6,8 +6,10 @@
 <div markdown="1">
  - [[test]]
 </div>
-<summary> 2주차 회의록</summary>
-<div markdown="2">
+</details>
+<details>
+<summary> 2 주차 회의록</summary>
+<div markdown="1">
  - [[test]]
 </div>
 </details>
