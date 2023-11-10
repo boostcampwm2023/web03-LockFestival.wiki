@@ -52,12 +52,6 @@
  - <a href="https://www.notion.so/55b23535288546149c5ba8ae7201d67c?pvs=4">J099_이선예</a>
 </div>
 </details>
-<details>
-<summary> 2주차 회의록</summary>
-<div markdown="1">
-- [[test]]
-</div>
-</details>
 
 ## 스프린트 
 ## 멘토링 일지 
