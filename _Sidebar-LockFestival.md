@@ -53,6 +53,25 @@
 </div>
 </details>
 
+<details>
+<summary> 2주차 회고록</summary>
+<div markdown="1">
+ - <a href="https://www.notion.so/2-fb8e8bc37d0a456cad7a6e9d29b74baf?pvs=4">팀 회고록</a>
+</div>
+<div markdown="1">
+ - <a href="https://www.notion.so/ce0402f3fe24470398430630ca0f6710?pvs=4">J002_강창한</a>
+</div>
+<div markdown="1">
+ - <a href="https://www.notion.so/73b0bd3d891745939a7cd978dd251456?pvs=4">J030_김정민</a>
+</div>
+<div markdown="1">
+ - <a href="https://www.notion.so/f3b8ca3f34d8420ebd96ead43b5574d5?pvs=4">J054_박정석</a>
+</div>
+<div markdown="1">
+ - <a href="https://www.notion.so/11dd4653b8914c8fa3a3471655d7d04a?pvs=4">J099_이선예</a>
+</div>
+</details>
+
 ## 스프린트 
 ## 멘토링 일지 
 ## 학습 노트
