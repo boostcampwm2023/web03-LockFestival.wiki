@@ -5,6 +5,7 @@
 [Commit Convention](https://www.notion.so/Commit-convention-1edb8ba6c8cc4557ae13c146378295f2?pvs=4)  
 [Coding Convention](https://www.notion.so/Coding-convention-Ref-be63c434db9d4cecaafdb58d543b7c76?pvs=4)  
 [Product Backlog](https://docs.google.com/spreadsheets/d/15R6BTRgr0Pb99JcfRCVGHQVKZmDctH2gH3uFY3SDvW8/edit#gid=185503767)
+[API Description-Swagger](http://www.lockfestival.com/api/swagger)
 ## 회의록 
 <details>
 <summary> 1주차 회의록</summary>
