@@ -173,6 +173,11 @@
 
 ## 멘토링 일지 
 ## 학습 노트
-[라이브러리, 사용하기전에 생각했나요?]()  
+ - <a href="https://www.notion.so/8b459eacab6b45f88b65a39768e59ddb?pvs=4">사용하기전에 생각했나요?</a>  
+
+ - <a href="https://www.notion.so/1a12c4aa25ab474880845e95e8934a6b?v=f97ec9c6368c416d9542979ab2e71c92&pvs=4">트러블 슈팅</a>  
+
+ - <a href="https://www.notion.so/812299eecc484bf693188e50edcce745?pvs=4">우리의 개발 과정</a>  
+
 [기술 공유]()  
 [고민한 사항]()
