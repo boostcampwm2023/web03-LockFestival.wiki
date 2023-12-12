@@ -1,4 +1,4 @@
-<p><strong>git flow</strong> vs github flow</p>
+<h2><strong>git flow</strong> vs github flow</h2>
 <ul>
 <li>git flow 결정(main과 dev를 구분하기 위해)
 <ul>
@@ -9,24 +9,33 @@
 </ul>
 <h2>Feature 브랜치 세분화</h2>
 
+feature: origin / upstream
+
+개인 포크 레포에 저장(upstream)
+
+어짜피 개인 레포에만 해당 브랜치 존재 → dev에 PR 요청
+
+현재까지의 과제 방식
+
+장점 : 로그가 좀 깔끔해짐 → 실수해도 PR 안하면 크게 문제없음
+
+**메인 레포에 저장(origin)**
+
+메인 레포에서 피처 브랜치 만들어서 dev에 PR 요청(삭제ox)
+
+장점: 실제로 브랜치가 보여서 누가 뭐하고 있는지 보임
+
+git checkout -b bfm-100_login_layout **–track** upstream/feature-user
 <details>
 <summary> <h3>브랜치명 정하기</h3></summary>
-<p><s>ex) Config/jeongseok/#24</s></p>
-<p><s>ex) Feat-jeongseok-24</s></p>
-<p><s>ex) Feat/#24</s></p>
-<p><strong>ex) Feat/FE/#24</strong></p>
-<p><s>ex) Feat/KCH/#24</s></p>
-<p>feature: origin / upstream</p>
-<p>개인 포크 레포에 저장(upstream)</p>
-<p>어짜피 개인 레포에만 해당 브랜치 존재 → dev에 PR 요청</p>
-<p>현재까지의 과제 방식</p>
-<p>장점 : 로그가 좀 깔끔해짐 → 실수해도 PR 안하면 크게 문제없음</p>
-<p><strong>메인 레포에 저장(origin)</strong></p>
-<p>메인 레포에서 피처 브랜치 만들어서 dev에 PR 요청(삭제ox)</p>
-<p>장점: 실제로 브랜치가 보여서 누가 뭐하고 있는지 보임</p>
-<p>git checkout -b bfm-100_login_layout <strong>–track</strong> upstream/feature-user</p>
-<p>ex) <s>Config/jeongseok/install-axios</s> : 작업에 따라 브랜치명이 길어지므로 제외</p>
-<p>ex) <s>Feat/install-axios</s> : 작업에 따라 브랜치명이 길어지므로 제외</p>
+<ul>
+    <li><p><s>ex) Feat-jeongseok-24</s> : '/'를 통해 폴더 구조를 만들고자 제외 </p></li>
+    <li><p><s>ex) Feat/#24</s> : 어떤 파트의 작업인지 확인하기 어려우므로 제외</p></li>
+    <li><p><s>ex) Feat/KCH/#24</s> : 한명이 작업하지 않을 수 있어서 제외</p></li>
+    <li><p>ex) <s>Config/jeongseok/install-axios</s> : 작업에 따라 브랜치명이 길어지므로 제외</p></li>
+    <li><p>ex) <s>Feat/install-axios</s> : 작업에 따라 브랜치명이 길어지므로 제외</p></li>
+    <li><p><strong>ex) Feat/FE/#24</strong> : 어떤 작업 / 어느 분야 / 어떤 이슈 를 표기할 수 있어 해당 방식으로 최종 선택 </p></li>
+</ul>
 </details>
 <h2>Git Flow의 기본 브랜치 명</h2>
 <ul>
@@ -57,10 +66,10 @@ Docs | 문서 작성 및 수정(README 수정)
 
 
 <h3>분야</h3>
-<p>BE or FE</p>
+<p>BE or FE or WE</p>
 
 <h4>원본 링크</h4>  
 
 [Branch Rule - Notion](https://www.notion.so/Branch-Rule-20791f6474c5462fad59c0a1b35faa84?pvs=4)  
 
-<h5>Last Updated: 2023.12.12. 14:14</h5>
+<h5>Last Updated: 2023.12.12. 14:51</h5>
