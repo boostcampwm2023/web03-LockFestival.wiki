@@ -232,17 +232,13 @@
  - <a href="https://www.notion.so/Sprint-05-f49cfff0532a4107a3e82ce1778fcdf3?pvs=4">스프린트 5</a>
  - <a href="https://www.notion.so/Sprint-06-d5f4531baca84034afa98f4f05112be9?pvs=4">스프린트 6</a>
 
-
-## 멘토링 일지
-
-
-
 ## 학습 노트
+
  - <a href="https://www.notion.so/8b459eacab6b45f88b65a39768e59ddb?pvs=4">사용하기전에 생각했나요?</a>  
 
  - <a href="https://www.notion.so/1a12c4aa25ab474880845e95e8934a6b?v=f97ec9c6368c416d9542979ab2e71c92&pvs=4">트러블 슈팅</a>  
 
  - <a href="https://www.notion.so/812299eecc484bf693188e50edcce745?pvs=4">우리의 개발 과정</a>  
 
-[기술 공유]()  
-[고민한 사항]()
+
+## 멘토링 일지
