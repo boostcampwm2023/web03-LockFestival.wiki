@@ -161,6 +161,68 @@
 </div>
 </details>
 
+<details>
+<summary> 3주차 회고록</summary>
+<div markdown="1">
+ - <a href="https://www.notion.so/3-885679afe3e443c5bb64ac24e7fb8a2f?pvs=4">팀 회고록</a>
+</div>
+<div markdown="1">
+ - <a href="https://www.notion.so/d54900e27dfb400aad05cd1cf3cea8e9?pvs=4">J002_강창한</a>
+</div>
+<div markdown="1">
+ - <a href="https://www.notion.so/8c6edddb2998485b80811fb2cfa9da77?pvs=4">J030_김정민</a>
+</div>
+<div markdown="1">
+ - <a href="https://www.notion.so/598be00a613944ef9424345858114655?pvs=4">J054_박정석</a>
+</div>
+<div markdown="1">
+ - <a href="https://www.notion.so/69bf5d322b5a44229d63e648264d0801?pvs=4">J099_이선예</a>
+</div>
+</details>
+
+<details>
+<summary> 4주차 회고록</summary>
+<div markdown="1">
+ - <a href="https://www.notion.so/4-4d6c3c261c74449ba8f8ec7414a2fe34?pvs=4">팀 회고록</a>
+</div>
+<div markdown="1">
+ - <a href="https://www.notion.so/c4dc3a867d2445ac81429de313ca3c9e?pvs=4">J002_강창한</a>
+</div>
+<div markdown="1">
+ - <a href="https://www.notion.so/5e3da932ac364725825381b856c3fac3?pvs=4">J030_김정민</a>
+</div>
+<div markdown="1">
+ - <a href="https://www.notion.so/c467338812c344549a0d733562c1b5e5?pvs=4">J054_박정석</a>
+</div>
+<div markdown="1">
+ - <a href="https://www.notion.so/3da1bceb77944ccb9efcef511ce3d362?pvs=4">J099_이선예</a>
+</div>
+</details>
+
+<details>
+<summary> 5주차 회고록</summary>
+<div markdown="1">
+ - <a href="https://www.notion.so/5-87550673c5824d75af39855d7771216a?pvs=4">팀 회고록</a>
+</div>
+<div markdown="1">
+ - <a href="https://www.notion.so/bf33c0f0b1aa43899b5ed7c57c0fc0b8?pvs=4">J002_강창한</a>
+</div>
+<div markdown="1">
+ - <a href="https://www.notion.so/ab4741e34b964bbcb5d800f1c8962b67?pvs=4">J030_김정민</a>
+</div>
+<div markdown="1">
+ - <a href="https://www.notion.so/50ec6a76d29b4cb7a0d569868657bf44?pvs=4">J054_박정석</a>
+</div>
+<div markdown="1">
+ - <a href="https://www.notion.so/a388052786114f75be42452b1c767788?pvs=4">J099_이선예</a>
+</div>
+</details>
+
+<details>
+<summary> 6주차 회고록</summary>
+
+</details>
+
 
 ## 스프린트
  - <a href="https://www.notion.so/Sprint-01-f427db812c9f461ebaffe53822d2c25f?pvs=4">스프린트 1</a>
@@ -171,7 +233,10 @@
  - <a href="https://www.notion.so/Sprint-06-d5f4531baca84034afa98f4f05112be9?pvs=4">스프린트 6</a>
 
 
-## 멘토링 일지 
+## 멘토링 일지
+
+
+
 ## 학습 노트
  - <a href="https://www.notion.so/8b459eacab6b45f88b65a39768e59ddb?pvs=4">사용하기전에 생각했나요?</a>  
 
