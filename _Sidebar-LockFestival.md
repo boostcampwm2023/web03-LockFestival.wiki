@@ -14,6 +14,8 @@
 
  - <a href="https://www.notion.so/Coding-convention-Ref-be63c434db9d4cecaafdb58d543b7c76?pvs=4">Coding Convention</a>  
 
+ - <a href="https://www.notion.so/PR-ISSUE-Template-c3e89d6c65ea4390a142a0cae3bbf7d3?pvs=4">PR & ISSUE Template</a>  
+
  - <a href="https://docs.google.com/spreadsheets/d/15R6BTRgr0Pb99JcfRCVGHQVKZmDctH2gH3uFY3SDvW8/edit#gid=185503767">Product Backlog</a>  
 
 
