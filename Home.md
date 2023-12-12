@@ -1,8 +1,7 @@
 <div align="center">
 
-# LockFestival
+![logo_leaf](https://github.com/boostcampwm2023/web03-LockFestival/assets/82202370/611437d3-1a9b-40d3-b8df-2fe0ebec0884)
 
-![22](https://github.com/boostcampwm2023/web03-LockFestival/assets/100738049/b4bcfece-8046-4d0d-aa58-82c23024f1a0)
 
 # 프로젝트 소개
 방탈출 테마 추천 및 방탈출 인원 모집 서비스
