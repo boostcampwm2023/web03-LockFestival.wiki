@@ -1,6 +1,9 @@
 ## Lock Festival 🔒
 
 ## Rules
+
+ - <a href="https://github.com/boostcampwm2023/web03-LockFestival/wiki/%ED%8C%80-%EB%A7%A5%EA%B1%B0%ED%95%80">Team MacGuffin</a> 
+
  - <a href="https://www.figma.com/file/K5ZjTmY9hrw6DhSYzx0MeN/Lock-Festival?type=design&mode=design&t=AmN2jjylJgEZFpvJ-1">Design</a>  
 
  - <a href="https://www.notion.so/Ground-Rule-d26a6a727e554d9aad8a016192998dc6?pvs=4">Ground Rule</a>  
@@ -13,13 +16,13 @@
 
  - <a href="https://docs.google.com/spreadsheets/d/15R6BTRgr0Pb99JcfRCVGHQVKZmDctH2gH3uFY3SDvW8/edit#gid=185503767">Product Backlog</a>  
 
+
+
+## Description
+
  - <a href="http://www.lockfestival.com/api/swagger">API Description-Swagger</a> 
 
  - <a href="https://www.notion.so/67d14706bc034dee8fc6f909ab71abea?pvs=4">Socket Description</a> 
-
- - <a href="https://github.com/boostcampwm2023/web03-LockFestival/wiki/%ED%8C%80-%EB%A7%A5%EA%B1%B0%ED%95%80">Team MacGuffin</a> 
-
-
 
 ## 학습 노트
 
