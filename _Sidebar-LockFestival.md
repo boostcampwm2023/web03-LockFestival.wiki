@@ -1,5 +1,6 @@
 ## Lock Festival 🔒
 
+## Rules
  - <a href="https://www.figma.com/file/K5ZjTmY9hrw6DhSYzx0MeN/Lock-Festival?type=design&mode=design&t=AmN2jjylJgEZFpvJ-1">Design</a>  
 
  - <a href="https://www.notion.so/Ground-Rule-d26a6a727e554d9aad8a016192998dc6?pvs=4">Ground Rule</a>  
