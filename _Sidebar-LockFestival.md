@@ -11,7 +11,7 @@
 <details>
 <summary> 1주차 회의록</summary>
 <div markdown="1">
- - <a href="https://www.notion.so/2023-10-11-511670d815634497a0b95d63f1efb28e?pvs=4">10.11(수)</a>
+ - <a href="https://www.notion.so/2023-10-11-511670d815634497a0b95d63f1efb28e?pvs=4">10.11(수)</a><br/>
  - <a href="https://www.notion.so/2023-10-24-dacf8fd2327f4afd95ea04a0e12df255?pvs=4">10.24(화)</a>
  - <a href="https://www.notion.so/2023-10-26-6e9f9601f0054520844abd2ec96e96ce?pvs=4">10.26(목)</a>
  - <a href="https://www.notion.so/2023-10-28-74276055afd4405a8c0f79e6f8aeca08?pvs=4">10.28(토)</a>
