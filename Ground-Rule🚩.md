@@ -21,7 +21,7 @@
 </ul>
 <h2>ISSUE 관리</h2>
 <ul>
-<li>이번 스프린트에 해야 할 작업**<code>Task</code>** 는 반드시 깃헙 이슈관리 <strong><code>Issues</code></strong> 탭에 이슈 항목으로 등록하고 관리한다
+<li>이번 스프린트에 해야 할 작업 <strong><code>Task</code></strong> 는 반드시 깃헙 이슈관리 <strong><code>Issues</code></strong> 탭에 이슈 항목으로 등록하고 관리한다
 <ul>
 <li>분야별로 label과 milestone을 준비해서 구분한다</li>
 </ul>
