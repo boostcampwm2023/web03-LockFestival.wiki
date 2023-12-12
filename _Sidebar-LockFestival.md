@@ -1,12 +1,24 @@
 ## Lock Festival 🔒
-[Design](https://www.figma.com/file/K5ZjTmY9hrw6DhSYzx0MeN/Lock-Festival?type=design&mode=design&t=AmN2jjylJgEZFpvJ-1)  
-[Ground Rule](https://www.notion.so/Ground-Rule-d26a6a727e554d9aad8a016192998dc6?pvs=4)  
-[Branch Rule](https://www.notion.so/Branch-Rule-20791f6474c5462fad59c0a1b35faa84?pvs=4)  
-[Commit Convention](https://www.notion.so/Commit-convention-1edb8ba6c8cc4557ae13c146378295f2?pvs=4)  
-[Coding Convention](https://www.notion.so/Coding-convention-Ref-be63c434db9d4cecaafdb58d543b7c76?pvs=4)  
-[Product Backlog](https://docs.google.com/spreadsheets/d/15R6BTRgr0Pb99JcfRCVGHQVKZmDctH2gH3uFY3SDvW8/edit#gid=185503767)  
-[API Description-Swagger](http://www.lockfestival.com/api/swagger)  
-[Team MacGuffin](https://github.com/boostcampwm2023/web03-LockFestival/wiki/%ED%8C%80-%EB%A7%A5%EA%B1%B0%ED%95%80)
+
+ - <a href="https://www.figma.com/file/K5ZjTmY9hrw6DhSYzx0MeN/Lock-Festival?type=design&mode=design&t=AmN2jjylJgEZFpvJ-1">Design</a>  
+
+ - <a href="https://www.notion.so/Ground-Rule-d26a6a727e554d9aad8a016192998dc6?pvs=4">Ground Rule</a>  
+
+ - <a href="https://www.notion.so/Branch-Rule-20791f6474c5462fad59c0a1b35faa84?pvs=4">Branch Rule</a>  
+
+ - <a href="https://www.notion.so/Commit-convention-1edb8ba6c8cc4557ae13c146378295f2?pvs=4">Commit Convention</a>  
+
+ - <a href="https://www.notion.so/Coding-convention-Ref-be63c434db9d4cecaafdb58d543b7c76?pvs=4">Coding Convention</a>  
+
+ - <a href="https://docs.google.com/spreadsheets/d/15R6BTRgr0Pb99JcfRCVGHQVKZmDctH2gH3uFY3SDvW8/edit#gid=185503767">Product Backlog</a>  
+
+ - <a href="http://www.lockfestival.com/api/swagger">API Description-Swagger</a> 
+
+ - <a href="https://www.notion.so/67d14706bc034dee8fc6f909ab71abea?pvs=4">Socket Description</a> 
+
+ - <a href="https://github.com/boostcampwm2023/web03-LockFestival/wiki/%ED%8C%80-%EB%A7%A5%EA%B1%B0%ED%95%80">Team MacGuffin</a> 
+
+
 
 ## 학습 노트
 
