@@ -177,7 +177,7 @@
 
  - <a href="https://www.notion.so/1a12c4aa25ab474880845e95e8934a6b?v=f97ec9c6368c416d9542979ab2e71c92&pvs=4">트러블 슈팅</a>  
 
- - <a href="https://www.notion.so/812299eecc484bf693188e50edcce745?pvs=4" target="_blank">우리의 개발 과정</a>  
+ - <a href="https://www.notion.so/812299eecc484bf693188e50edcce745?pvs=4">우리의 개발 과정</a>  
 
 [기술 공유]()  
 [고민한 사항]()
