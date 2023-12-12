@@ -7,37 +7,66 @@
 [Product Backlog](https://docs.google.com/spreadsheets/d/15R6BTRgr0Pb99JcfRCVGHQVKZmDctH2gH3uFY3SDvW8/edit#gid=185503767)  
 [API Description-Swagger](http://www.lockfestival.com/api/swagger)  
 [Team MacGuffin](https://github.com/boostcampwm2023/web03-LockFestival/wiki/%ED%8C%80-%EB%A7%A5%EA%B1%B0%ED%95%80)
-## 회의록 
+## 회의록
 <details>
-<summary> 1주차 회의록</summary>
+<summary> 사전 회의 </summary>
 <div markdown="1">
  - <a href="https://www.notion.so/2023-10-11-511670d815634497a0b95d63f1efb28e?pvs=4">10.11(수)</a><br/>
- - <a href="https://www.notion.so/2023-10-24-dacf8fd2327f4afd95ea04a0e12df255?pvs=4">10.24(화)</a>
- - <a href="https://www.notion.so/2023-10-26-6e9f9601f0054520844abd2ec96e96ce?pvs=4">10.26(목)</a>
- - <a href="https://www.notion.so/2023-10-28-74276055afd4405a8c0f79e6f8aeca08?pvs=4">10.28(토)</a>
- - <a href="https://www.notion.so/2023-10-31-90799a6e66ad4b99a103628e28a65a4f?pvs=4">10.31(화)</a>
- - <a href="https://www.notion.so/2023-11-02-56089b40579a438eb14e92dd93587170?pvs=4">11.02(목)</a>
- - <a href="https://www.notion.so/2023-11-04-2241de68a455480f917490c39e1ad736?pvs=4">11.04(토)</a>
- - <a href="https://www.notion.so/2023-11-06-d485dac16d2941febf80608c5df7664d?pvs=4">11.06(월)</a>
- - <a href="https://www.notion.so/2023-11-07-deff13a3a5b64af7a03f77ad3a40c997?pvs=4">11.07(화)</a>
- - <a href="https://www.notion.so/2023-11-08-9e1324a72f0b419a8a83297e5c2385bf?pvs=4">11.08(수)</a>
- - <a href="https://www.notion.so/2023-11-09-240149ce4797492c97b6f2541cbe6b25?pvs=4">11.09(목)</a>
- - <a href="https://www.notion.so/2023-11-13-336737910b2a4a25bded2b64b8774a9d?pvs=4">11.13(일)</a>
- - <a href="https://www.notion.so/2023-11-14-e00ea162c3064dc99a413a64c637323f?pvs=4">11.14(화)</a>
- - <a href="https://www.notion.so/2023-11-15-b1109266436f4528ae23899f65d777e5?pvs=4">11.15(수)</a>
- - <a href="https://www.notion.so/2023-11-20-ac226b9efd3b42af9b49ab78e3b274e4?pvs=4">11.20(월)</a>
- - <a href="https://www.notion.so/2023-11-21-ff515ff95b7b4f6491b776339adb6426?pvs=4">11.21(화)</a>
- - <a href="https://www.notion.so/2023-12-09-df9df50cb6824235bdb7454c9c61cc35?pvs=4">12.09(토)</a>
-
-
+ - <a href="https://www.notion.so/2023-10-24-dacf8fd2327f4afd95ea04a0e12df255?pvs=4">10.24(화)</a><br/>
+ - <a href="https://www.notion.so/2023-10-26-6e9f9601f0054520844abd2ec96e96ce?pvs=4">10.26(목)</a><br/>
+ - <a href="https://www.notion.so/2023-10-28-74276055afd4405a8c0f79e6f8aeca08?pvs=4">10.28(토)</a><br/>
+ - <a href="https://www.notion.so/2023-10-31-90799a6e66ad4b99a103628e28a65a4f?pvs=4">10.31(화)</a><br/>
+ - <a href="https://www.notion.so/2023-11-02-56089b40579a438eb14e92dd93587170?pvs=4">11.02(목)</a><br/>
+ - <a href="https://www.notion.so/2023-11-04-2241de68a455480f917490c39e1ad736?pvs=4">11.04(토)</a><br/>
+</div>
+</details>
+ 
+<details>
+<summary> 1주차 회의록 </summary>
+<div markdown="1">
+ - <a href="https://www.notion.so/2023-11-06-d485dac16d2941febf80608c5df7664d?pvs=4">11.06(월)</a><br/>
+ - <a href="https://www.notion.so/2023-11-07-deff13a3a5b64af7a03f77ad3a40c997?pvs=4">11.07(화)</a><br/>
+ - <a href="https://www.notion.so/2023-11-08-9e1324a72f0b419a8a83297e5c2385bf?pvs=4">11.08(수)</a><br/>
+ - <a href="https://www.notion.so/2023-11-09-240149ce4797492c97b6f2541cbe6b25?pvs=4">11.09(목)</a><br/>
 </div>
 </details>
 <details>
-<summary> 2주차 회의록</summary>
+<summary> 2주차 회의록 </summary>
 <div markdown="1">
- - [[test]]
+ - <a href="https://www.notion.so/2023-11-13-336737910b2a4a25bded2b64b8774a9d?pvs=4">11.13(일)</a><br/>
+ - <a href="https://www.notion.so/2023-11-14-e00ea162c3064dc99a413a64c637323f?pvs=4">11.14(화)</a><br/>
+ - <a href="https://www.notion.so/2023-11-15-b1109266436f4528ae23899f65d777e5?pvs=4">11.15(수)</a><br/>
 </div>
 </details>
+
+<details>
+<summary> 3주차 회의록 </summary>
+<div markdown="1">
+ - <a href="https://www.notion.so/2023-11-20-ac226b9efd3b42af9b49ab78e3b274e4?pvs=4">11.20(월)</a><br/>
+ - <a href="https://www.notion.so/2023-11-21-ff515ff95b7b4f6491b776339adb6426?pvs=4">11.21(화)</a><br/>
+</div>
+</details>
+
+<details>
+<summary> 4주차 회의록 </summary>
+<div markdown="1">
+</div>
+</details>
+
+<details>
+<summary> 5주차 회의록 </summary>
+<div markdown="1">
+</div>
+</details>
+
+<details>
+<summary> 6주차 회의록 </summary>
+<div markdown="1">
+ - <a href="https://www.notion.so/2023-12-09-df9df50cb6824235bdb7454c9c61cc35?pvs=4">12.09(토)</a><br/>
+</div>
+</details>
+
+
 
 ## 데일리 스크럼
 <details>
@@ -91,6 +120,7 @@
  - <a href="https://www.notion.so/11dd4653b8914c8fa3a3471655d7d04a?pvs=4">J099_이선예</a>
 </div>
 </details>
+
 
 ## 스프린트 
 ## 멘토링 일지 
