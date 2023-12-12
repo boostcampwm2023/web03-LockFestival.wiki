@@ -73,13 +73,52 @@
 <summary> 1주차</summary>
 <div markdown="1">
  - <a href="https://www.notion.so/11-06-ae2ead7fcb294661ac203888bdde3171?pvs=4">11.06(월)</a><br/>
- - <a href="https://www.notion.so/11-06-ae2ead7fcb294661ac203888bdde3171?pvs=4">11.06(월)</a><br/>
+ - <a href="https://www.notion.so/11-07-2639abadf37e474f8b75b3eb10290768?pvs=4">11.07(화)</a><br/>
+ - <a href="https://www.notion.so/11-08-ac475f8a51f7405e93e3e5fcae0171c3?pvs=4">11.08(수)</a><br/>
+ - <a href="https://www.notion.so/11-09-37a82d6fb4b0468894ea52dacb8f5231?pvs=4">11.09(목)</a><br/>
 </div>
 </details>
+
 <details>
 <summary> 2주차</summary>
 <div markdown="1">
- - [[test]]
+ - <a href="https://www.notion.so/11-14-94a0541276154b50ac2e0fbcd5771cbc?pvs=4">11.14(화)</a><br/>
+ - <a href="https://www.notion.so/11-15-71c95e98405c46f9ad185cd1d44ce8d9?pvs=4">11.15(수)</a><br/>
+ - <a href="https://www.notion.so/11-16-3d58b6e03f0d4c398df7375aea2c3c47?pvs=4">11.16(목)</a><br/>
+</div>
+</details>
+
+<details>
+<summary> 3주차</summary>
+<div markdown="1">
+ - <a href="https://www.notion.so/11-21-4cdadb2fc1e945c3ae412041a016e5d0?pvs=4">11.21(화)</a><br/>
+ - <a href="https://www.notion.so/11-22-77b6ba9c4f48495a8216421ddc812c02?pvs=4">11.22(수)</a><br/>
+ - <a href="https://www.notion.so/11-23-144f68e4943f406795524eb758f69d25?pvs=4">11.23(목)</a><br/>
+</div>
+</details>
+
+<details>
+<summary> 4주차</summary>
+<div markdown="1">
+ - <a href="https://www.notion.so/11-28-b93f62978d6f42878fc944f4437cefd6?pvs=4">11.28(화)</a><br/>
+ - <a href="https://www.notion.so/11-29-7da3ed01c4a74fa9806557ebf0c0cb7a?pvs=4">11.29(수)</a><br/>
+ - <a href="https://www.notion.so/11-30-f1a5081239154a17b02ad571935756bc?pvs=4">11.30(목)</a><br/>
+</div>
+</details>
+
+<details>
+<summary> 5주차</summary>
+<div markdown="1">
+ - <a href="https://www.notion.so/12-05-83850c44dcd74d769be4ac2a3614ab13?pvs=4">12.05(화)</a><br/>
+ - <a href="https://www.notion.so/12-06-ebdc1897f34c405e947ea065954c8341?pvs=4">12.06(수)</a><br/>
+ - <a href="https://www.notion.so/12-07-5c304d02c95d44fe89de2b57a1d8bf57?pvs=4">12.07(목)</a><br/>
+</div>
+</details>
+
+<details>
+<summary> 6주차</summary>
+<div markdown="1">
+ - <a href="https://www.notion.so/12-12-a87627952a574807acf99def01588062?pvs=4">12.12(화)</a><br/>
 </div>
 </details>
 
