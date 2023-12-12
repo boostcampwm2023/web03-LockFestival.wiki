@@ -72,7 +72,8 @@
 <details>
 <summary> 1주차</summary>
 <div markdown="1">
- - [[test]]
+ - <a href="https://www.notion.so/11-06-ae2ead7fcb294661ac203888bdde3171?pvs=4">11.06(월)</a><br/>
+ - <a href="https://www.notion.so/11-06-ae2ead7fcb294661ac203888bdde3171?pvs=4">11.06(월)</a><br/>
 </div>
 </details>
 <details>
