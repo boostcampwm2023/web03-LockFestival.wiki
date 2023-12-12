@@ -19,7 +19,7 @@
 <li>오늘 할일 할당 및 공유</li>
 <li>오늘의 노래를 공유해요</li>
 </ul>
-<h2>ISSUE 관리 ****</h2>
+<h2>ISSUE 관리</h2>
 <ul>
 <li>이번 스프린트에 해야 할 작업**<code>Task</code>** 는 반드시 깃헙 이슈관리 <strong><code>Issues</code></strong> 탭에 이슈 항목으로 등록하고 관리한다
 <ul>
@@ -78,3 +78,9 @@
 <!-- notionvc: 86bfd8c3-74be-49ab-b9db-2e3b5c4b3fbe --><!--EndFragment-->
 </body>
 </html>
+
+<h4>원본 링크</h4>  
+
+[Ground Rule - Notion](https://www.notion.so/Ground-Rule-d26a6a727e554d9aad8a016192998dc6?pvs=4)  
+
+<h5>Last Updated: 2023.11.30. 10:45</h5>
