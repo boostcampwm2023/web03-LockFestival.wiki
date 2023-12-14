@@ -147,6 +147,8 @@
 <summary> 6주차</summary>
 <div markdown="1">
  - <a href="https://www.notion.so/12-12-a87627952a574807acf99def01588062?pvs=4">12.12(화)</a><br/>
+ - <a href="https://www.notion.so/12-13-a6918b81f69a47709db1a6bc9a22a963?pvs=4">12.13(수)</a><br/>
+ - <a href="https://www.notion.so/12-14-bc3f365cd9e84f9891cef48658c6f5fc?pvs=4">12.14(목)</a><br/>
 </div>
 </details>
 
