@@ -184,6 +184,17 @@
     이 경우 요청으로 들어온 테마가 아니더라도 미리 캐시에 저장시켜요.
     
 
+## 🤷‍♂️ 진행 상황
+### [앞으로 더 고려할 점](https://github.com/boostcampwm2023/web03-LockFestival/wiki/%5BBE%5D-%ED%81%AC%EB%A1%A4%EB%9F%AC-%EC%BA%90%EC%8B%B1/_edit#%EF%B8%8F%EC%95%9E%EC%9C%BC%EB%A1%9C-%EB%8D%94-%EA%B3%A0%EB%A0%A4%ED%95%A0-%EC%A0%90)의 2,3번 수행 [#421](https://github.com/boostcampwm2023/web03-LockFestival/pull/421)
+현재 대부분의 크롤러가 단일 테마의 조회만 지원하고 있어요.  
+유일하게 지원하는 `넥스트에디션`에 대해서만 한 번의 요청으로 지점 내 테마들을 모두 캐싱하도록 처리했어요.
+테스트 결과 실제로 전송되는 요청 수를 줄일 수 있었습니다.
+하지만, 부하테스트 결과 개선된 코드가 오히려 성능이 안나오는 이슈가 있었습니다.
+
+추측하기론, 현재 코드는 캐시의 key를 변경하면서 데이터베이스를 무조건 한 번 접근한 후 반환하고 있습니다.  
+이로 인해서 데이터베이스 접근 오버헤드가 발생해서 시간이 되려 늦어진 것으로 판단됩니다.
+
+
 > **Reference**  
 Caching  
 [https://docs.nestjs.com/techniques/caching](https://docs.nestjs.com/techniques/caching)  
