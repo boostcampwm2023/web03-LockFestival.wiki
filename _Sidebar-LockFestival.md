@@ -19,11 +19,22 @@
  - <a href="https://docs.google.com/spreadsheets/d/15R6BTRgr0Pb99JcfRCVGHQVKZmDctH2gH3uFY3SDvW8/edit#gid=185503767">Product Backlog</a>  
 
 ## 개발일지
+
 - [🚀 성능 최적화(디바운스와 쓰로틀링)](https://github.com/boostcampwm2023/web03-LockFestival/wiki/%F0%9F%9A%80-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94(%EB%94%94%EB%B0%94%EC%9A%B4%EC%8A%A4%EC%99%80-%EC%93%B0%EB%A1%9C%ED%8B%80%EB%A7%81))  
+- [[FE] 채팅-1 채팅을 어떻게 저장할까?](https://www.notion.so/1-50e54ab32df8452eb622ecf3de7ea195?pvs=4)
+- [[FE] 채팅-2 읽지 않은 사람 수를 어떻게 계산할까?](https://www.notion.so/2-2798a3ff00774dffa80d1a36a15a73d8?pvs=4)
+- [[FE] 채팅-3 프로필을 보여주는 경우](https://www.notion.so/3-daa03fb181e2460ba10c7b592edf25fe?pvs=4)
+- [[FE] 채팅-4 프로필을 보여주는 경우](https://www.notion.so/4-84cfb90771854d3398d482a823e24b8a?pvs=4)
+- [[FE] 채팅-5 프로필을 보여주는 경우](https://www.notion.so/5-e360a964d502452abfd484eb313b0894?pvs=4)
+- [[FE] 무한스크롤과 IntersectionObserver hook 만들기](https://www.notion.so/IntersectionObserver-hook-36a30abca97a4579948685ddff712a70?pvs=4)
+- [[FE] recoil의 atomFamily 사용하기](https://www.notion.so/recoil-atomFamily-01534c03af8a42988447447b83438f8a?pvs=4)
+- [[FE] 반응형 스켈레톤 UI 만들기](https://www.notion.so/UI-48be7dc42c3c483dbcf98aced305c652?pvs=4)
+- [[FE] svg파일을 React에서 컴포넌트처럼 사용하기](https://www.notion.so/svg-React-bb2f02d0dd954dd28dd0beac401b4a64?pvs=4)
 - [[BE] 채팅방 이벤트 정리](https://github.com/boostcampwm2023/web03-LockFestival/wiki/%5BBE%5D-%EC%B1%84%ED%8C%85%EB%B0%A9-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%A0%95%EB%A6%AC)  
 - [[BE] 안읽은 사람수 계산하기 ](https://github.com/boostcampwm2023/web03-LockFestival/wiki/%5BBE%5D-%EC%95%88%EC%9D%BD%EC%9D%80-%EC%82%AC%EB%9E%8C%EC%88%98-%EA%B3%84%EC%82%B0%ED%95%98%EA%B8%B0)
 - [[BE] 크롤러 캐싱 ](https://github.com/boostcampwm2023/web03-LockFestival/wiki/%5BBE%5D-%ED%81%AC%EB%A1%A4%EB%9F%AC-%EC%BA%90%EC%8B%B1)
-
+- [[BE] ]()
+- [[BE] ]()
 ## Description
 
  - <a href="http://www.lockfestival.com/api/swagger">API Description-Swagger</a> 
