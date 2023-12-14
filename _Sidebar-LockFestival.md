@@ -38,6 +38,8 @@
 - [[BE] S3을 사용해보았어요](https://www.notion.so/S3-d6cab23320344bf98a83ea88e84ae41a?pvs=4)
 - [[BE] 성능테스트 환경 구축](https://www.notion.so/d8df60b5f565467da790ec376f93921e?pvs=4)
 - [[BE] 채팅 아키텍처 구성하기](https://www.notion.so/72df1f75dcdc47d28c600cfb7d20866e?pvs=4)
+- [[BE] swagger가 작성한 코드보다 길어질 때](https://github.com/boostcampwm2023/web03-LockFestival/wiki/%5BBE%5D-swagger%EA%B0%80-%EC%9E%91%EC%84%B1%ED%95%9C-%EC%BD%94%EB%93%9C%EB%B3%B4%EB%8B%A4-%EA%B8%B8%EC%96%B4%EC%A7%88-%EB%95%8C)
+- [[BE] @OptionalGuard 데코레이터](https://github.com/boostcampwm2023/web03-LockFestival/wiki/%5BBE%5D-@OptionalGuard-%EB%8D%B0%EC%BD%94%EB%A0%88%EC%9D%B4%ED%84%B0)
 ## Description
 
  - <a href="http://www.lockfestival.com/api/swagger">API Description-Swagger</a> 
