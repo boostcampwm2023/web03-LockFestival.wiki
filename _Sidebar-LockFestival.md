@@ -35,7 +35,6 @@
 - [[BE] 크롤러 캐싱 ](https://github.com/boostcampwm2023/web03-LockFestival/wiki/%5BBE%5D-%ED%81%AC%EB%A1%A4%EB%9F%AC-%EC%BA%90%EC%8B%B1)
 - [[BE] 네이버 소셜 로그인](https://www.notion.so/dcc91d3bb38449399fe67cb303655897?pvs=4)
 - [[BE] 테마 관련 API 캐싱적용](https://www.notion.so/API-88674b78e9344bb58d79f4e180f65c7c?pvs=4)
-- [[BE] API 호출 시 서버에서 소켓 이벤트를 어떻게 발생 시켜야할까?](https://www.notion.so/API-4a818021fd2646c799f288b0c590c742?pvs=4)
 - [[BE] S3을 사용해보았어요](https://www.notion.so/S3-d6cab23320344bf98a83ea88e84ae41a?pvs=4)
 - [[BE] 성능테스트 환경 구축](https://www.notion.so/d8df60b5f565467da790ec376f93921e?pvs=4)
 - [[BE] 채팅 아키텍처 구성하기](https://www.notion.so/72df1f75dcdc47d28c600cfb7d20866e?pvs=4)
