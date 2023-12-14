@@ -19,7 +19,7 @@
  - <a href="https://docs.google.com/spreadsheets/d/15R6BTRgr0Pb99JcfRCVGHQVKZmDctH2gH3uFY3SDvW8/edit#gid=185503767">Product Backlog</a>  
 
 ## 개발일지
-
+[🚀 성능 최적화(디바운스와 쓰로틀링)](https://github.com/boostcampwm2023/web03-LockFestival/wiki/%F0%9F%9A%80-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94(%EB%94%94%EB%B0%94%EC%9A%B4%EC%8A%A4%EC%99%80-%EC%93%B0%EB%A1%9C%ED%8B%80%EB%A7%81))  
 [[BE] 채팅방 이벤트 정리](https://github.com/boostcampwm2023/web03-LockFestival/wiki/%5BBE%5D-%EC%B1%84%ED%8C%85%EB%B0%A9-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%A0%95%EB%A6%AC)
 
 ## Description
