@@ -20,7 +20,7 @@
 
 ## 개발일지
 
-- [🚀 성능 최적화(디바운스와 쓰로틀링)](https://github.com/boostcampwm2023/web03-LockFestival/wiki/%F0%9F%9A%80-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94(%EB%94%94%EB%B0%94%EC%9A%B4%EC%8A%A4%EC%99%80-%EC%93%B0%EB%A1%9C%ED%8B%80%EB%A7%81))  
+- [[FE] 성능 최적화(디바운스와 쓰로틀링)](https://github.com/boostcampwm2023/web03-LockFestival/wiki/%F0%9F%9A%80-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94(%EB%94%94%EB%B0%94%EC%9A%B4%EC%8A%A4%EC%99%80-%EC%93%B0%EB%A1%9C%ED%8B%80%EB%A7%81))  
 - [[FE] 채팅-1 채팅을 어떻게 저장할까?](https://www.notion.so/1-50e54ab32df8452eb622ecf3de7ea195?pvs=4)
 - [[FE] 채팅-2 읽지 않은 사람 수를 어떻게 계산할까?](https://www.notion.so/2-2798a3ff00774dffa80d1a36a15a73d8?pvs=4)
 - [[FE] 채팅-3 프로필을 보여주는 경우](https://www.notion.so/3-daa03fb181e2460ba10c7b592edf25fe?pvs=4)
@@ -33,8 +33,12 @@
 - [[BE] 채팅방 이벤트 정리](https://github.com/boostcampwm2023/web03-LockFestival/wiki/%5BBE%5D-%EC%B1%84%ED%8C%85%EB%B0%A9-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%A0%95%EB%A6%AC)  
 - [[BE] 안읽은 사람수 계산하기 ](https://github.com/boostcampwm2023/web03-LockFestival/wiki/%5BBE%5D-%EC%95%88%EC%9D%BD%EC%9D%80-%EC%82%AC%EB%9E%8C%EC%88%98-%EA%B3%84%EC%82%B0%ED%95%98%EA%B8%B0)
 - [[BE] 크롤러 캐싱 ](https://github.com/boostcampwm2023/web03-LockFestival/wiki/%5BBE%5D-%ED%81%AC%EB%A1%A4%EB%9F%AC-%EC%BA%90%EC%8B%B1)
-- [[BE] ]()
-- [[BE] ]()
+- [[BE] 네이버 소셜 로그인](https://www.notion.so/dcc91d3bb38449399fe67cb303655897?pvs=4)
+- [[BE] 테마 관련 API 캐싱적용](https://www.notion.so/API-88674b78e9344bb58d79f4e180f65c7c?pvs=4)
+- [[BE] API 호출 시 서버에서 소켓 이벤트를 어떻게 발생 시켜야할까?](https://www.notion.so/API-4a818021fd2646c799f288b0c590c742?pvs=4)
+- [[BE] S3을 사용해보았어요](https://www.notion.so/S3-d6cab23320344bf98a83ea88e84ae41a?pvs=4)
+- [[BE] 성능테스트 환경 구축](https://www.notion.so/d8df60b5f565467da790ec376f93921e?pvs=4)
+- [[BE] 채팅 아키텍처 구성하기](https://www.notion.so/72df1f75dcdc47d28c600cfb7d20866e?pvs=4)
 ## Description
 
  - <a href="http://www.lockfestival.com/api/swagger">API Description-Swagger</a> 
