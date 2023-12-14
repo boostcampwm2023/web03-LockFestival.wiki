@@ -19,7 +19,9 @@
  - <a href="https://docs.google.com/spreadsheets/d/15R6BTRgr0Pb99JcfRCVGHQVKZmDctH2gH3uFY3SDvW8/edit#gid=185503767">Product Backlog</a>  
 
 ## 개발일지
-<a href="https://github.com/boostcampwm2023/web03-LockFestival/wiki/%5BBE%5D-%EC%B1%84%ED%8C%85%EB%B0%A9-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%A0%95%EB%A6%AC"?[BE]채팅방 이벤트 정리</a>
+
+[[BE] 채팅방 이벤트 정리](https://github.com/boostcampwm2023/web03-LockFestival/wiki/%5BBE%5D-%EC%B1%84%ED%8C%85%EB%B0%A9-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%A0%95%EB%A6%AC)
+
 ## Description
 
  - <a href="http://www.lockfestival.com/api/swagger">API Description-Swagger</a> 
