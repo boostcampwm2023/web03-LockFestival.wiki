@@ -144,15 +144,11 @@ async getAllGroups(@Req() { user }, @Query() findOptions, paginationOptions) {
 
         
 
-> **Reference
-
-decorator**
-> [optional_authentication_in_nestjs-stackoverflow](https://stackoverflow.com/questions/53249800/optional-authentication-in-nestjs)
-
-> [Reflector-NestJS](https://docs.nestjs.com/fundamentals/execution-context#reflection-and-metadata)
-
-> [Reflect-MDN](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Reflect)
-> [nestjs-custom-decorator-toss](https://toss.tech/article/nestjs-custom-decorator)
-> **MetaData**
-> [중복코드 따운 ! 재사용성 비상 ! mapped-type나와 !](https://www.notion.so/mapped-type-b0ecec2d804a4b3d85544d0bc6a93b07?pvs=21)
->
+> **Reference**  <br><br>
+**decorator**  
+[optional_authentication_in_nestjs-stackoverflow](https://stackoverflow.com/questions/53249800/optional-authentication-in-nestjs)  
+[Reflector-NestJS](https://docs.nestjs.com/fundamentals/execution-context#reflection-and-metadata)  
+[Reflect-MDN](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Reflect)  
+[nestjs-custom-decorator-toss](https://toss.tech/article/nestjs-custom-decorator)  <br><br>
+> **MetaData**  
+[중복코드 따운 ! 재사용성 비상 ! mapped-type나와 !](https://www.notion.so/mapped-type-b0ecec2d804a4b3d85544d0bc6a93b07?pvs=21)  
